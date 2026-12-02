@@ -835,3 +835,36 @@ section.contact-me {
         margin-bottom: 20px;
     }
 }
+/* SEO / identity additions */
+.section-heading h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+}
+
+.section-heading h1.site-name {
+    font-size: 40px;
+    margin-bottom: 4px;
+}
+
+.section-heading .tagline {
+    display: block;
+    font-size: 17px;
+    color: #a43f49;
+    margin-bottom: 30px;
+}
+
+.profile-links {
+    display: block;
+    margin-top: 15px;
+}
+
+.profile-links a {
+    margin-right: 12px;
+    white-space: nowrap;
+}
+
+.menu .social-network ul li a.txt-icon {
+    font-weight: 700;
+    font-size: 12px;
+}
